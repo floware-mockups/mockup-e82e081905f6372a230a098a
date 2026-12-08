@@ -1,0 +1,281 @@
+{
+  "title": "Catalogo dei corsi di formazione interna",
+  "description": "Consulta l’offerta formativa, verifica date e posti disponibili e registra le nuove edizioni dei corsi.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "catalogo-corsi",
+      "title": "Catalogo corsi",
+      "description": "Corsi interni organizzati per categoria, con docente, calendario e disponibilità.",
+      "metrics": [
+        {
+          "label": "Corsi attivi",
+          "value": "8"
+        },
+        {
+          "label": "Posti disponibili",
+          "value": "42"
+        },
+        {
+          "label": "Prossimo corso",
+          "value": "12/06/2026"
+        }
+      ],
+      "columns": [
+        "Corso",
+        "Categoria",
+        "Docente",
+        "Data",
+        "Posti disponibili"
+      ],
+      "rows": [
+        [
+          "Scrittura chiara",
+          "Comunicazione",
+          "Lumo Riva",
+          "12/06/2026",
+          "6"
+        ],
+        [
+          "Fogli di calcolo essenziali",
+          "Competenze digitali",
+          "Vela Neri",
+          "14/06/2026",
+          "4"
+        ],
+        [
+          "Accoglienza allo sportello",
+          "Servizi interni",
+          "Nubi Sera",
+          "16/06/2026",
+          "8"
+        ],
+        [
+          "Organizzare il lavoro",
+          "Gestione",
+          "Limo Doria",
+          "18/06/2026",
+          "5"
+        ],
+        [
+          "Documenti accessibili",
+          "Comunicazione",
+          "Tesa Vento",
+          "20/06/2026",
+          "3"
+        ],
+        [
+          "Sicurezza degli archivi",
+          "Competenze digitali",
+          "Miro Lume",
+          "23/06/2026",
+          "7"
+        ],
+        [
+          "Collaborare nei progetti",
+          "Gestione",
+          "Sole Vira",
+          "25/06/2026",
+          "4"
+        ],
+        [
+          "Procedure di acquisto",
+          "Servizi interni",
+          "Runa Feli",
+          "27/06/2026",
+          "5"
+        ]
+      ],
+      "form": [
+        "Corso",
+        "Categoria",
+        "Docente",
+        "Data",
+        "Posti disponibili"
+      ]
+    },
+    {
+      "id": "docenti",
+      "title": "Docenti",
+      "description": "Elenco dei docenti interni e delle aree formative curate.",
+      "metrics": [
+        {
+          "label": "Docenti disponibili",
+          "value": "6"
+        },
+        {
+          "label": "Aree formative",
+          "value": "4"
+        },
+        {
+          "label": "Edizioni assegnate",
+          "value": "8"
+        }
+      ],
+      "columns": [
+        "Docente",
+        "Area",
+        "Corsi assegnati",
+        "Prossima data"
+      ],
+      "rows": [
+        [
+          "Lumo Riva",
+          "Comunicazione",
+          "1",
+          "12/06/2026"
+        ],
+        [
+          "Vela Neri",
+          "Competenze digitali",
+          "1",
+          "14/06/2026"
+        ],
+        [
+          "Nubi Sera",
+          "Servizi interni",
+          "1",
+          "16/06/2026"
+        ],
+        [
+          "Limo Doria",
+          "Gestione",
+          "1",
+          "18/06/2026"
+        ],
+        [
+          "Tesa Vento",
+          "Comunicazione",
+          "1",
+          "20/06/2026"
+        ],
+        [
+          "Miro Lume",
+          "Competenze digitali",
+          "1",
+          "23/06/2026"
+        ],
+        [
+          "Sole Vira",
+          "Gestione",
+          "1",
+          "25/06/2026"
+        ],
+        [
+          "Runa Feli",
+          "Servizi interni",
+          "1",
+          "27/06/2026"
+        ]
+      ],
+      "form": [
+        "Docente",
+        "Area",
+        "Corsi assegnati",
+        "Prossima data"
+      ]
+    },
+    {
+      "id": "edizioni-concluse",
+      "title": "Edizioni concluse",
+      "description": "Riepilogo delle edizioni recenti con presenze e posti utilizzati.",
+      "metrics": [
+        {
+          "label": "Edizioni concluse",
+          "value": "8"
+        },
+        {
+          "label": "Partecipanti",
+          "value": "53"
+        },
+        {
+          "label": "Tasso medio di partecipazione",
+          "value": "84%"
+        }
+      ],
+      "columns": [
+        "Corso",
+        "Categoria",
+        "Docente",
+        "Data",
+        "Partecipanti",
+        "Posti utilizzati"
+      ],
+      "rows": [
+        [
+          "Comunicare con chiarezza",
+          "Comunicazione",
+          "Lumo Riva",
+          "18/05/2026",
+          "9",
+          "10"
+        ],
+        [
+          "Tabelle pratiche",
+          "Competenze digitali",
+          "Vela Neri",
+          "20/05/2026",
+          "7",
+          "8"
+        ],
+        [
+          "Orientamento ai servizi",
+          "Servizi interni",
+          "Nubi Sera",
+          "22/05/2026",
+          "6",
+          "8"
+        ],
+        [
+          "Pianificare le attività",
+          "Gestione",
+          "Limo Doria",
+          "24/05/2026",
+          "8",
+          "10"
+        ],
+        [
+          "Testi accessibili",
+          "Comunicazione",
+          "Tesa Vento",
+          "26/05/2026",
+          "5",
+          "6"
+        ],
+        [
+          "Archiviazione digitale",
+          "Competenze digitali",
+          "Miro Lume",
+          "28/05/2026",
+          "6",
+          "8"
+        ],
+        [
+          "Lavorare per obiettivi",
+          "Gestione",
+          "Sole Vira",
+          "30/05/2026",
+          "7",
+          "9"
+        ],
+        [
+          "Gestire le richieste",
+          "Servizi interni",
+          "Runa Feli",
+          "01/06/2026",
+          "5",
+          "7"
+        ]
+      ],
+      "form": [
+        "Corso",
+        "Categoria",
+        "Docente",
+        "Data",
+        "Partecipanti",
+        "Posti utilizzati"
+      ]
+    }
+  ],
+  "layout": "schede"
+}
